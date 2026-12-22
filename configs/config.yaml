@@ -1,0 +1,25 @@
+project:
+  name: "DS310_BodyShaming_ViBSCC-SA"
+  random_seed: 42
+
+paths:
+  raw_final_dataset: "data/02_interim/05_final_dataset/final_dataset.csv"
+  processed_dir: "data/03_processed"
+  emoji_vi_csv: "data/dictionaries/emoji_vi_dict.csv"
+  teencode_dict: "data/dictionaries/teencode.csv"  
+  stopwords_txt: "data/dictionaries/vietnamese_stopwords.txt"
+
+preprocessing_scenarios:
+  - name: "sc1_baseline"                  # Kịch bản 1: Làm sạch cơ bản, giữ nguyên emoji & teencode
+  - name: "sc2_emoji_visolex"             # Kịch bản 2: Dịch emoji sang tiếng Việt -> ViSoLex (visonorm)
+  - name: "sc3_emoji_teencode_visolex"    # Kịch bản 3: Dịch emoji sang tiếng Việt -> Teencode thủ công -> ViSoLex (visonorm)
+
+models:
+  ml_branch:
+    - "mnb"           # Multinomial Naive Bayes
+    - "lr"            # Logistic Regression
+    - "svm"           # Support Vector Machine
+  dl_branch:
+    - "visobert"      # ViSoBERT (giữ nguyên văn bản tự nhiên & dấu câu)
+    - "phobert_base"  # PhoBERT-base (tách từ PyVi, giữ dấu câu)
+    - "phobert_large" # PhoBERT-large (tách từ PyVi, giữ dấu câu)

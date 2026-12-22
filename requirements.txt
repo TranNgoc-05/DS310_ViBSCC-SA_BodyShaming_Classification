@@ -1,0 +1,26 @@
+# Data & Utils
+numpy
+pandas
+scipy
+PyYAML
+tqdm
+joblib
+
+# Vietnamese NLP, Emoji & ViSoLex
+pyvi
+emoji
+emote
+attridict
+datasets
+
+# Traditional Machine Learning (MNB, Logistic Regression, SVM)
+scikit-learn
+
+# Deep Learning & Pretrained Models (PhoBERT, ViSoBERT, ViSoLex)
+torch
+transformers==4.47.1
+huggingface-hub>=0.24.0,<1.0
+
+# Visualization
+matplotlib
+seaborn

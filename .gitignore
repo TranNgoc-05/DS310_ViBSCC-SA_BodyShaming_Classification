@@ -1,0 +1,53 @@
+# --- 1. Dữ liệu dự án (Lưu trên Google Drive, chỉ giữ lại cấu trúc thư mục) ---
+data/01_raw/*
+!data/01_raw/.gitkeep
+
+data/02_interim/**/*
+!data/02_interim/**/.gitkeep
+
+data/03_processed/**/*
+!data/03_processed/**/.gitkeep
+
+# Chặn toàn bộ file dữ liệu (.csv, .xlsx, .json...) ở mọi nơi trong repo
+*.csv
+*.txt
+*.xlsx
+*.xls
+*.tsv
+
+# Ngoại lệ: Giữ lại file cài đặt thư viện của dự án
+!requirements.txt
+
+# Giữ lại cấu trúc thư mục rỗng trong data/dictionaries/ (nếu có tạo file .gitkeep)
+!data/dictionaries/.gitkeep
+
+# --- 2. Model checkpoints & Logs nặng ---
+outputs/checkpoints/*
+!outputs/checkpoints/.gitkeep
+
+outputs/logs/*
+!outputs/logs/.gitkeep
+
+outputs/predictions/*
+!outputs/predictions/.gitkeep
+
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.pkl
+*.joblib
+
+# --- 3. Python & Jupyter ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# --- 4. Hệ điều hành & IDE ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
