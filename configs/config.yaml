@@ -22,4 +22,3 @@ models:
   dl_branch:
     - "visobert"      # ViSoBERT (giữ nguyên văn bản tự nhiên & dấu câu)
     - "phobert_base"  # PhoBERT-base (tách từ PyVi, giữ dấu câu)
-    - "phobert_large" # PhoBERT-large (tách từ PyVi, giữ dấu câu)

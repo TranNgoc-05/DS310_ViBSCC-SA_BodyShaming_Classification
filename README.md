@@ -39,10 +39,10 @@ DS310_BodyShaming_ViBSCC-SA/
 │   ├── 03_processed/                         # Dữ liệu đầu ra theo từng kịch bản & từng mô hình
 │   │   ├── sc1_baseline/                     # Kịch bản 1: Làm sạch cơ bản
 │   │   │   ├── ml_branch/                    # sc1_baseline_mnb.csv, sc1_baseline_lr.csv, sc1_baseline_svm.csv
-│   │   │   └── dl_branch/                    # sc1_baseline_visobert.csv, sc1_baseline_phobert_base.csv, sc1_baseline_phobert_large.csv
+│   │   │   └── dl_branch/                    # sc1_baseline_visobert.csv, sc1_baseline_phobert_base.csv
 │   │   ├── sc2_emoji_visolex/                # Kịch bản 2: Emoji (tiếng Việt) -> ViSoLex
 │   │   │   ├── ml_branch/                    # sc2_emoji_visolex_mnb.csv, sc2_emoji_visolex_lr.csv, sc2_emoji_visolex_svm.csv
-│   │   │   └── dl_branch/                    # sc2_emoji_visolex_visobert.csv, sc2_emoji_visolex_phobert_base.csv,  sc2_emoji_visolex_phobert_large.csv
+│   │   │   └── dl_branch/                    # sc2_emoji_visolex_visobert.csv, sc2_emoji_visolex_phobert_base.csv
 │   │   └── sc3_emoji_teencode_visolex/       # Kịch bản 3: Emoji -> Teencode thủ công -> ViSoLex
 │   │       ├── ml_branch/                    # sc3_emoji_teencode_visolex_mnb.csv, sc3_emoji_teencode_visolex_lr.csv, sc3_emoji_teencode_visolex_svm.csv
 │   │       └── dl_branch/                    # sc3_emoji_teencode_visolex_visobert.csv, sc3_emoji_teencode_visolex_phobert_base.csv, sc3_emoji_teencode_visolex_phobert_large.csv
