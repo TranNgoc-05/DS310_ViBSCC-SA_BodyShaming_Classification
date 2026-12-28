@@ -1,0 +1,82 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="BrlTx5fErjwHUheVAmty" name="Trang-1">
+    <mxGraphModel dx="1370" dy="650" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="720" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" value="Tiền xử lý và mô hình phân loại phân cấp" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=34;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" vertex="1">
+          <mxGeometry x="42" y="36" width="1196" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" value="ViBSCC · 6.595 bình luận · Split 70/15/15 · 4 pipelines × 3 mô hình" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=19;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" vertex="1">
+          <mxGeometry x="42" y="89" width="1196" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="features" parent="1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;container=1;recursiveResize=0;collapsible=0;" vertex="1">
+          <mxGeometry x="42" y="151" width="382" height="386" as="geometry" />
+        </mxCell>
+        <mxCell id="cascade" parent="1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;container=1;recursiveResize=0;collapsible=0;" vertex="1">
+          <mxGeometry x="448" y="151" width="382" height="386" as="geometry" />
+        </mxCell>
+        <mxCell id="multitask" parent="1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;container=1;recursiveResize=0;collapsible=0;" vertex="1">
+          <mxGeometry x="854" y="151" width="382" height="386" as="geometry" />
+        </mxCell>
+        <mxCell id="features_title" parent="features" value="Preprocessing &amp;amp; Features" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=24;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" vertex="1">
+          <mxGeometry x="20" y="17" width="342" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="features_cleanup" parent="features" value="Unicode NFC + URL cleanup" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=18;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" vertex="1">
+          <mxGeometry x="20" y="55" width="342" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="scenario_0" parent="features" value="P0 · Cleanup only + emoji gốc" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=20;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" vertex="1">
+          <mxGeometry x="20" y="94" width="342" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="scenario_1" parent="features" value="P1 · Manual map + emoji gốc" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=20;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" vertex="1">
+          <mxGeometry x="20" y="144" width="342" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="scenario_2" parent="features" value="P2 · Manual map + emoji → text" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=20;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" vertex="1">
+          <mxGeometry x="20" y="194" width="342" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="scenario_3" parent="features" value="P3 · ViSoLex + emoji gốc" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=20;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" vertex="1">
+          <mxGeometry x="20" y="244" width="342" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="tfidf" parent="features" value="TF-IDF: word (1–2) + char (3–5)" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=18;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" vertex="1">
+          <mxGeometry x="20" y="318" width="342" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="cascade_title" parent="cascade" value="Cascade LR / Linear SVM" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=23;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" vertex="1">
+          <mxGeometry x="20" y="17" width="342" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="cascade_models" parent="cascade" value="3 classifiers riêng mỗi hệ" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=21;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" vertex="1">
+          <mxGeometry x="20" y="78" width="342" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="cascade_scope" parent="cascade" value="C · toàn bộ mẫu train&lt;br/&gt;S · chỉ C1&lt;br/&gt;A · C1 và C2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=21;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" vertex="1">
+          <mxGeometry x="20" y="134" width="342" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="cascade_inference" parent="cascade" value="Inference: C → S/A" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=19;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" vertex="1">
+          <mxGeometry x="20" y="318" width="342" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="multitask_title" parent="multitask" value="Main model · Multi-task MLP" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=23;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" vertex="1">
+          <mxGeometry x="20" y="17" width="342" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="multitask_heads" parent="multitask" value="TF-IDF → shared 128 units&lt;br/&gt;3 heads: C / S / A" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=21;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" vertex="1">
+          <mxGeometry x="20" y="77" width="342" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="multitask_loss" parent="multitask" value="Loss masking" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=21;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" vertex="1">
+          <mxGeometry x="20" y="150" width="342" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="multitask_scope" parent="multitask" value="C · toàn bộ mẫu train&lt;br/&gt;S · chỉ C1&lt;br/&gt;A · C1 và C2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=21;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" vertex="1">
+          <mxGeometry x="20" y="183" width="342" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="multitask_inference" parent="multitask" value="3 seeds · Inference C → S/A&lt;br/&gt;Đối chứng P1: 3 MLP riêng" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=19;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" vertex="1">
+          <mxGeometry x="20" y="309" width="342" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="evaluation_title" parent="1" value="Đánh giá trên gold test chung" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=24;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" vertex="1">
+          <mxGeometry x="42" y="563" width="1196" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="evaluation_metrics" parent="1" value="Macro-F1 từng trục · Exact triplet match trên toàn test và nhóm C1/C2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=19;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" vertex="1">
+          <mxGeometry x="42" y="605" width="1196" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="evaluation_modes" parent="1" value="Conditional (gold C) · End-to-end (predicted C) · Exact triplet match C/S/A" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=19;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" vertex="1">
+          <mxGeometry x="42" y="641" width="1196" height="28" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

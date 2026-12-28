@@ -1,0 +1,133 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="-K1S-FHt0p52er1jJq6A" name="Trang-1">
+    <mxGraphModel dx="1431" dy="679" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="720" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="snapshot" parent="1" style="text;html=1;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=17;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" value="Tiến độ 01/12/2026　·　6.595 bình luận　·　A: Gemini 3.5 Flash-Lite　·　B: GPT-5.4 mini" vertex="1">
+          <mxGeometry height="44" width="1186" x="94" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="label_top" parent="1" style="text;html=1;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=14;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" value="CHUẨN BỊ VÀ GÁN NHÃN" vertex="1">
+          <mxGeometry height="22" width="420" x="42" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="label_bottom" parent="1" style="text;html=1;align=left;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;fontSize=14;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" value="KIỂM TRA CHẤT LƯỢNG VÀ XUẤT DỮ LIỆU" vertex="1">
+          <mxGeometry height="22" width="480" x="42" y="316" as="geometry" />
+        </mxCell>
+        <mxCell id="calibration" parent="1" style="rounded=0;whiteSpace=wrap;html=1;spacing=6;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=16;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" value="Hiệu chỉnh guideline&lt;br&gt;2 annotator gán thử&lt;br&gt;3 vòng hiệu chỉnh" vertex="1">
+          <mxGeometry height="102" width="192" x="42" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="gold" parent="1" style="rounded=0;whiteSpace=wrap;html=1;spacing=6;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=16;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" value="Gold: 300 mẫu&lt;br&gt;2 người gán C/S/A&lt;br&gt;Đo đồng thuận&lt;br&gt;Phân xử bất đồng" vertex="1">
+          <mxGeometry height="102" width="194" x="266" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="prompt" parent="1" style="rounded=0;whiteSpace=wrap;html=1;spacing=6;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=16;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" value="Đánh giá prompt&lt;br&gt;Gold dev: 151 mẫu&lt;br&gt;Gold test: 149 mẫu" vertex="1">
+          <mxGeometry height="102" width="188" x="492" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="llm" parent="1" style="rounded=0;whiteSpace=wrap;html=1;spacing=6;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=16;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" value="HAI LLM ĐANG GÁN&lt;br&gt;A: 4.525 (68,6%)&lt;br&gt;B: 4.900 (74,3%)&lt;br&gt;Có kết quả cả hai: 4.525" vertex="1">
+          <mxGeometry height="102" width="210" x="712" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="route" parent="1" style="rhombus;whiteSpace=wrap;html=1;spacing=6;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=16;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" value="Khớp 3 trục, hợp lệ&lt;br&gt;và không có điểm&lt;br&gt;tin cậy &amp;lt; 0,70?" vertex="1">
+          <mxGeometry height="136" width="260" x="968" y="123" as="geometry" />
+        </mxCell>
+        <mxCell id="human" parent="1" style="rounded=0;whiteSpace=wrap;html=1;spacing=6;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=16;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" value="Chuyển người duyệt&lt;br&gt;Phân xử và chốt cả bộ C/S/A" vertex="1">
+          <mxGeometry height="62" width="345" x="441" y="263" as="geometry" />
+        </mxCell>
+        <mxCell id="sample" parent="1" style="rounded=0;whiteSpace=wrap;html=1;spacing=6;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=16;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" value="QC mù nhãn tự nhận&lt;br&gt;Mục tiêu 250 mẫu" vertex="1">
+          <mxGeometry height="104" width="204" x="996" y="363" as="geometry" />
+        </mxCell>
+        <mxCell id="quality" parent="1" style="rhombus;whiteSpace=wrap;html=1;spacing=6;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=16;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" value="QC có trọng số&lt;br&gt;≥ 80% mỗi trục?" vertex="1">
+          <mxGeometry height="134" width="204" x="758" y="348" as="geometry" />
+        </mxCell>
+        <mxCell id="resolve_qc" parent="1" style="rounded=0;whiteSpace=wrap;html=1;spacing=6;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=16;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" value="Chốt bất đồng QC&lt;br&gt;Người phân xử và&lt;br&gt;cập nhật nhãn cuối" vertex="1">
+          <mxGeometry height="104" width="214" x="511" y="363" as="geometry" />
+        </mxCell>
+        <mxCell id="complete" parent="1" style="rhombus;whiteSpace=wrap;html=1;spacing=6;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=16;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" value="Đã xử lý hết&lt;br&gt;các dòng chờ&lt;br&gt;và bất đồng?" vertex="1">
+          <mxGeometry height="134" width="205" x="273" y="348" as="geometry" />
+        </mxCell>
+        <mxCell id="export" parent="1" style="rounded=0;whiteSpace=wrap;html=1;spacing=6;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=16;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" value="Xuất bộ dữ liệu&lt;br&gt;Nhãn C/S/A và&lt;br&gt;nguồn nhãn từng dòng" vertex="1">
+          <mxGeometry height="104" width="198" x="42" y="363" as="geometry" />
+        </mxCell>
+        <mxCell id="revise" parent="1" style="rounded=0;whiteSpace=wrap;html=1;spacing=6;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=16;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" value="Xử lý lại nhóm lỗi&lt;br&gt;Lấy mẫu QC mới" vertex="1">
+          <mxGeometry height="74" width="222" x="749" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="finish_review" parent="1" style="rounded=0;whiteSpace=wrap;html=1;spacing=6;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=15;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" value="Hoàn tất phần duyệt&lt;br&gt;Nhập nhãn đã phân xử" vertex="1">
+          <mxGeometry height="74" width="193" x="279" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="calibration" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=1;fontColor=#000000;" target="gold">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="gold" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=1;fontColor=#000000;" target="prompt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="prompt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=1;fontColor=#000000;" target="llm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="llm" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;strokeWidth=1;fontColor=#000000;" target="route">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="route_yes" edge="1" parent="1" source="route" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=15;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" target="sample" value="Có">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="route_no" edge="1" parent="1" source="route" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=15;endArrow=block;endFill=1;exitX=0.25;exitY=0.75;exitPerimeter=0;entryX=1;entryY=0.5;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" target="human" value="Không">
+          <mxGeometry relative="1" x="0.25" as="geometry">
+            <mxPoint y="-12" as="offset" />
+            <Array as="points">
+              <mxPoint x="1033" y="294" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="human" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;exitX=0;exitY=0.5;entryX=0.5;entryY=0;strokeColor=#000000;strokeWidth=1;fontColor=#000000;" target="complete">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="375.5" y="294" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="sample" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;strokeColor=#000000;strokeWidth=1;fontColor=#000000;" target="quality">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qc_yes" edge="1" parent="1" source="quality" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=15;endArrow=block;endFill=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" target="resolve_qc" value="Có">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qc_no" edge="1" parent="1" source="quality" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=15;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" target="revise" value="Không">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="29" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qc_retry" edge="1" parent="1" source="revise" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=1;entryY=0.5;strokeColor=#000000;strokeWidth=1;fontColor=#000000;" target="sample">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1235" y="587" />
+              <mxPoint x="1235" y="415" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="resolve_qc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;strokeColor=#000000;strokeWidth=1;fontColor=#000000;" target="complete">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="complete_yes" edge="1" parent="1" source="complete" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=15;endArrow=block;endFill=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" target="export" value="Có">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="complete_no" edge="1" parent="1" source="complete" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=15;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;" target="finish_review" value="Không">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="29" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="review_retry" edge="1" parent="1" source="finish_review" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;dashed=1;endArrow=block;endFill=1;exitX=0;exitY=0.5;entryX=0.25;entryY=0.75;entryPerimeter=0;strokeColor=#000000;strokeWidth=1;fontColor=#000000;" target="complete">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="251" y="587" />
+              <mxPoint x="251" y="508" />
+              <mxPoint x="324.25" y="508" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
