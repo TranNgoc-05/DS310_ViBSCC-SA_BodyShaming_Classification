@@ -25,7 +25,7 @@ class ViBSCCPreprocessingPipeline:
         project_root: str | Path,
         emoji_dict_rel: str = "data/dictionaries/emoji_vi_dict.csv",
         teencode_rel: str = "data/dictionaries/teencode.csv",
-        stopwords_rel: str = "data/dictionaries/vietnamese_stopwords.txt",
+        stopwords_rel: str = "data/dictionaries/vietnamese-stopwords.txt",
         use_visolex: bool = True,
     ):
         self.project_root = Path(project_root)

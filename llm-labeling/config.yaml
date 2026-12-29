@@ -1,0 +1,97 @@
+# ======================================================================
+# Config chính. Đường dẫn tính từ thư mục chứa file này.
+# Để chạy thật: thay data/raw/data.csv và data/gold/gold.csv bằng file thật (cùng tên, cùng cột),
+# điền API key vào .env, rồi chạy các lệnh trong README (bỏ cờ --mock).
+# ======================================================================
+project: appearance-sarcasm
+prompt_version: v1                    # prompts/<version>/{system.txt,fewshot.jsonl}. Đổi khi sửa prompt.
+guideline: guideline/guideline_v1.md  # phiên bản tại máy dùng cho các lượt gán nhãn đã lưu
+guideline_fallback: guideline/guideline_public.md
+seed: 42
+
+input:
+  path: data/raw/data.csv             # cột: id, text
+  id_col: id
+  text_col: text
+
+# Guideline không có nhãn "không chắc" (đã có quy tắc ưu tiên khi phân vân) -> tắt.
+# Muốn bật: đặt tên nhãn (ví dụ "unsure"), mẫu nào model chọn nhãn đó sẽ chuyển cho người.
+unsure_label: null
+
+# Tên nhóm = tên cột trong file gold (c_label, s_label, a_label). Thứ tự = thứ tự xét: C -> S -> A.
+tasks:
+  c_label:
+    description: "Trục C - Loại biểu đạt"
+    labels:
+      C0: "Không xúc phạm"
+      C1: "Mỉa mai / chế giễu gián tiếp"
+      C2: "Xúc phạm trực diện"
+  s_label:
+    description: "Trục S - Cơ chế mỉa mai (khác S0 chỉ khi C1)"
+    labels:
+      S0: "Không áp dụng (C0 hoặc C2)"
+      S_LEX: "Ngôn từ & xu hướng (khen đểu, từ lóng, meme)"
+      S_FIG: "Hình tượng & tu từ (ẩn dụ, phóng đại, câu hỏi tu từ)"
+      S_OTH: "Phi ngôn ngữ & hỗn hợp (emoji, dấu câu, không rõ cơ chế trội)"
+  a_label:
+    description: "Trục A - Khía cạnh ngoại hình bị công kích (A0 chỉ khi C0)"
+    labels:
+      A0: "Không áp dụng (C0)"
+      A_BODY: "Hình thể"
+      A_HEAD: "Khuôn mặt, da & tóc"
+      A_GEN: "Tổng thể / nhiều khía cạnh / khác"
+
+# Ràng buộc giữa các trục. Tổ hợp vi phạm (từ model HOẶC từ người) bị chặn/đưa cho người duyệt.
+constraints:
+  - when:    {c_label: C0}
+    require: {s_label: [S0], a_label: [A0]}
+  - when:    {c_label: C1}
+    require: {s_label: [S_LEX, S_FIG, S_OTH], a_label: [A_BODY, A_HEAD, A_GEN]}
+  - when:    {c_label: C2}
+    require: {s_label: [S0], a_label: [A_BODY, A_HEAD, A_GEN]}
+
+# Hai model KHÁC HỌ. Tên model đổi thường xuyên: kiểm tra danh sách model hiện có trên tài khoản.
+models:
+  A:
+    provider: gemini                  # gói miễn phí, nhiều key (GEMINI_API_KEYS=key1,key2,... trong .env)
+    model: gemini-3.5-flash-lite      # 
+    temperature: 0
+    max_tokens: 4000                  # mỗi lượt trả về nhãn cho cả lô (batch_size dòng)
+    rpm: 4                            # THEO TỪNG KEY. Đặt thấp hơn một chút so với RPM trong Limits (ví dụ Limits = 5)
+    rpd: 20                           # THEO TỪNG KEY và từng model: đúng số RPD trong Limits
+    batch_size: 25                    # số dòng mỗi lượt gọi. 5.000 dòng / 25 = 200 lượt = 10 key-ngày với RPD 20
+    concurrency: 2
+    options:
+      keys_env: GEMINI_API_KEYS
+      relax_safety: false             # đặt true chỉ khi bình luận bị bộ lọc an toàn chặn nhiều
+  B:
+    provider: openai
+    model: gpt-5.4-mini               
+    temperature: null                 # model suy luận thường không nhận temperature
+    max_tokens: 16000                  # gồm cả token suy luận; mỗi lượt trả nhãn cho cả lô
+    rpm: 9                            # THEO TỪNG KEY, thấp hơn Limits một chút (Limits = 3)
+    tpm: 90000                        # Limits = 10.000. Mỗi lượt gọi tính (prompt + lô dòng + max_tokens) vào TPM
+    rpd: 50                           # đúng RPD trong Limits
+    batch_size: 50                    # TPM 10K giới hạn kích cỡ MỘT lượt gọi: giữ <= ~25 (prompt ~3K + dòng + max_tokens < 10K)
+    concurrency: 2
+    price_in: 5.0                     # USD / 1M token -> `labeler status` ước tính chi phí
+    price_out: 30.0
+    options:
+      keys_env: OPENAI_API_KEYS       # nhiều key cách nhau bằng dấu phẩy; hoặc dùng OPENAI_API_KEY
+      reasoning_effort: low           # none|low|medium|high. Mặc định medium rất tốn (token suy luận tính như token ra)
+
+routing:
+  # Một DÒNG được nhận tự động khi: A và B khớp ở cả 3 trục, tổ hợp hợp lệ, và confidence >= ngưỡng.
+  # Ngược lại cả dòng đi qua người duyệt (người gán đủ 3 trục để không sinh tổ hợp vô lý).
+  # Confidence tự báo chỉ là tín hiệu phụ: chỉnh ngưỡng dựa trên gold dev.
+  min_confidence: 0.7
+
+gold:
+  path: data/gold/gold.csv            # cột: id, text, c_label, s_label, a_label
+  dev_ratio: 0.5                      # dev: chỉnh prompt thoải mái. test: chỉ đo MỘT lần khi đóng băng prompt
+  stratify_by: [c_label, s_label, a_label]   # chia dev/test cân theo tổ hợp nhãn
+
+qc:
+  sample_size: 250                    # số DÒNG kiểm tra mù, lấy phân tầng theo tổ hợp nhãn tự động
+  min_per_stratum: 8
+  min_accuracy: 0.80                  # quyết định TRƯỚC khi xem kết quả; áp cho từng trục

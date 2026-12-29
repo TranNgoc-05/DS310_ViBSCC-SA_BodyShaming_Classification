@@ -1,0 +1,4 @@
+# Ví dụ bổ sung ngoài bảng ví dụ chuẩn trong guideline (bảng đó đã được đưa vào prompt).
+# Chỉ thêm ca KHÓ rút ra từ phân tích lỗi trên gold dev; KHÔNG lấy từ gold (sẽ làm số đo bị ảo cao).
+# Mỗi dòng một JSON; dòng bắt đầu bằng # bị bỏ qua. Trường: text, labels (đủ 3 trục), note (tuỳ chọn), confidence (mặc định 0.9)
+# {"text": "...", "labels": {"c_label": "C1", "s_label": "S_FIG", "a_label": "A_BODY"}, "note": "vì sao"}

@@ -1,0 +1,157 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="721tAcnApjvQ4u-dn2Lm" name="Trang-1">
+    <mxGraphModel dx="1262" dy="643" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="720" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="summary" parent="1" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;align=left;fontSize=22;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;fontColor=#000000;" value="4 pipeline tiền xử lý × 3 mô hình = 12 cấu hình" vertex="1">
+          <mxGeometry height="36" width="1196" x="42" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="prep_title" parent="1" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;align=center;fontSize=20;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;fontColor=#000000;" value="Preprocessing" vertex="1">
+          <mxGeometry height="28" width="278" x="255" y="132" as="geometry" />
+        </mxCell>
+        <mxCell id="models_title" parent="1" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;align=center;fontSize=20;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;fontColor=#000000;" value="Mô hình" vertex="1">
+          <mxGeometry height="28" width="218" x="787" y="132" as="geometry" />
+        </mxCell>
+        <mxCell id="data" parent="1" style="rounded=0;whiteSpace=wrap;html=1;spacing=5;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=20;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;fontColor=#000000;" value="Dataset&lt;div&gt;6.595 mẫu&lt;br&gt;Split 70/15/15&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="175" x="42" y="288" as="geometry" />
+        </mxCell>
+        <mxCell id="p0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;spacing=5;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=20;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;fontColor=#000000;" value="P0 · Cleanup only" vertex="1">
+          <mxGeometry height="66" width="278" x="255" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;spacing=5;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=20;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;fontColor=#000000;" value="P1 · Manual map&lt;br/&gt;Giữ emoji gốc" vertex="1">
+          <mxGeometry height="66" width="278" x="255" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;spacing=5;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=20;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;fontColor=#000000;" value="P2 · Manual map&lt;br/&gt;Emoji → text" vertex="1">
+          <mxGeometry height="66" width="278" x="255" y="365" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;spacing=5;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=20;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;fontColor=#000000;" value="P3 · ViSoLex&lt;br/&gt;Giữ emoji gốc" vertex="1">
+          <mxGeometry height="66" width="278" x="255" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="tfidf" parent="1" style="rounded=0;whiteSpace=wrap;html=1;spacing=5;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=18;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;fontColor=#000000;" value="TF-IDF&lt;br/&gt;Word + char&lt;br/&gt;Fit theo pipeline&lt;br/&gt;trên train" vertex="1">
+          <mxGeometry height="126" width="172" x="575" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="lr" parent="1" style="rounded=0;whiteSpace=wrap;html=1;spacing=5;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=19;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;fontColor=#000000;" value="Cascade LR" vertex="1">
+          <mxGeometry height="90" width="218" x="787" y="201" as="geometry" />
+        </mxCell>
+        <mxCell id="svm" parent="1" style="rounded=0;whiteSpace=wrap;html=1;spacing=5;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=19;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;fontColor=#000000;" value="Cascade Linear SVM" vertex="1">
+          <mxGeometry height="90" width="218" x="787" y="303" as="geometry" />
+        </mxCell>
+        <mxCell id="mlp" parent="1" style="rounded=0;whiteSpace=wrap;html=1;spacing=5;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=19;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;fontColor=#000000;" value="Multi-task MLP&lt;br/&gt;3 heads C/S/A&lt;br/&gt;Masked loss" vertex="1">
+          <mxGeometry height="90" width="218" x="787" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="evaluate" parent="1" style="rounded=0;whiteSpace=wrap;html=1;spacing=5;fillColor=none;strokeColor=#000000;strokeWidth=1;fontSize=18;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;fontColor=#000000;" value="&lt;span class=&quot;aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none&quot; style=&quot;color: rgba(0,0,0,var(--O42jJQ,1)); caret-color: rgb(0, 0, 0); --Ys-XuQ: none; font-kerning: none;&quot;&gt;Macro-F1 / Precision / Recall, confusion matrix theo trục;&lt;/span&gt;&lt;div&gt;&lt;span class=&quot;aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none&quot; style=&quot;color: rgba(0,0,0,var(--O42jJQ,1)); caret-color: rgb(0, 0, 0); --Ys-XuQ: none; font-kerning: none;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span class=&quot;aJVfog font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none&quot; style=&quot;color: rgba(0,0,0,var(--O42jJQ,1)); caret-color: rgb(0, 0, 0); --Ys-XuQ: none; font-kerning: none;&quot;&gt;&amp;nbsp;Conditional + End-to-End và Ex&lt;/span&gt;&lt;span style=&quot;color: rgba(0,0,0,var(--O42jJQ,1)); caret-color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); background-color: transparent;&quot;&gt;act-triplet Accuracy.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="227" width="218" x="1051" y="227" as="geometry" />
+        </mxCell>
+        <mxCell id="metric_note" parent="1" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;align=left;fontSize=20;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;fontColor=#000000;" value="&lt;strong&gt;Suy luận theo C → S/A · Đánh giá S/A với C của người gán và C của mô hình&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="38" width="1196" x="42" y="599" as="geometry" />
+        </mxCell>
+        <mxCell id="data_to_p0" edge="1" parent="1" source="data" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="p0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="235" y="348" />
+              <mxPoint x="235" y="198" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p0_to_tfidf" edge="1" parent="1" source="p0" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="tfidf">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="554" y="198" />
+              <mxPoint x="554" y="348" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="data_to_p1" edge="1" parent="1" source="data" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="p1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="235" y="348" />
+              <mxPoint x="235" y="298" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1_to_tfidf" edge="1" parent="1" source="p1" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="tfidf">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="554" y="298" />
+              <mxPoint x="554" y="348" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="data_to_p2" edge="1" parent="1" source="data" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="p2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="235" y="348" />
+              <mxPoint x="235" y="398" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_to_tfidf" edge="1" parent="1" source="p2" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="tfidf">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="554" y="398" />
+              <mxPoint x="554" y="348" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="data_to_p3" edge="1" parent="1" source="data" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="p3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="235" y="348" />
+              <mxPoint x="235" y="498" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_to_tfidf" edge="1" parent="1" source="p3" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="tfidf">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="554" y="498" />
+              <mxPoint x="554" y="348" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tfidf_to_lr" edge="1" parent="1" source="tfidf" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="lr">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="768" y="348" />
+              <mxPoint x="768" y="246" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lr_to_test" edge="1" parent="1" source="lr" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="evaluate">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1026" y="246" />
+              <mxPoint x="1026" y="348" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tfidf_to_svm" edge="1" parent="1" source="tfidf" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="svm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="svm_to_test" edge="1" parent="1" source="svm" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="evaluate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tfidf_to_mlp" edge="1" parent="1" source="tfidf" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="mlp">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="768" y="348" />
+              <mxPoint x="768" y="450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mlp_to_test" edge="1" parent="1" source="mlp" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="evaluate">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1026" y="450" />
+              <mxPoint x="1026" y="348" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qHApArsnrAg3HsOruZtv-1" parent="1" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;spacing=0;fillColor=none;strokeColor=none;align=center;fontSize=20;fontFamily=Segoe UI, Arial, sans-serif;fontStyle=1;fontColor=#000000;" value="Evaluation" vertex="1">
+          <mxGeometry height="28" width="218" x="1034" y="132" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

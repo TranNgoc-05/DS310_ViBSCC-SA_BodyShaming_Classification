@@ -7,7 +7,7 @@ paths:
   processed_dir: "data/03_processed"
   emoji_vi_csv: "data/dictionaries/emoji_vi_dict.csv"
   teencode_dict: "data/dictionaries/teencode.csv"  
-  stopwords_txt: "data/dictionaries/vietnamese_stopwords.txt"
+  stopwords_txt: "data/dictionaries/vietnamese-stopwords.txt"
 
 preprocessing_scenarios:
   - name: "sc1_baseline"                  # Kịch bản 1: Làm sạch cơ bản, giữ nguyên emoji & teencode
@@ -22,3 +22,4 @@ models:
   dl_branch:
     - "visobert"      # ViSoBERT (giữ nguyên văn bản tự nhiên & dấu câu)
     - "phobert_base"  # PhoBERT-base (tách từ PyVi, giữ dấu câu)
+    - "phobert_large" # PhoBERT-large (tách từ PyVi, giữ dấu câu)
